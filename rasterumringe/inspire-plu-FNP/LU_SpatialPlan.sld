@@ -30,7 +30,7 @@ xsi:schemaLocation="http://www.opengis.net/sld http://schemas.opengis.net/sld/1.
       	</se:Geometry>
       	<se:Stroke>
         	<se:SvgParameter name="stroke">#000000</se:SvgParameter>
-        	<se:SvgParameter name="stroke-width">0.2</se:SvgParameter>
+        	<se:SvgParameter name="stroke-width">2</se:SvgParameter>
       	</se:Stroke>
     	</se:LineSymbolizer>
   	</se:Rule>
